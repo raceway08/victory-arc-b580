@@ -138,7 +138,7 @@ Four more frames of that session: [v23-01](https://raw.githubusercontent.com/den
 
 What the numbers say: `clip` stays at 0.0–0.3% and the day frames use 74–85% of the brightness range —
 that is what the missing white glare looks like when measured. The black triangular shards on the
-character are the open symptom of this release.
+character are the open symptom of this release. The investigation and source-integration status are documented in [docs/arc-b580-triangle-shards.md](docs/arc-b580-triangle-shards.md).
 
 ### v2.1, the D3D12-only build, from its 77-minute session
 
