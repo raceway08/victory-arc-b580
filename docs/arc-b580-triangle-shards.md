@@ -28,6 +28,8 @@ The proposed snippet is a useful description of the idea, but it is not the test
 - Its helper defaults to enabled on every GPU. Longshot's documented default is Intel-only, with an environment override.
 - Names such as `NOP_DRAW`, `NOP_DRAW_IDX`, `end_pass()`, `rec_cur`, and `part_work` are implementation-specific and must be verified against the actual replay code.
 - The current `raceway08/victory-arc-b580` repository is a release/documentation repository. Its tracked tree contains `README.md`, `DEVELOPERS.md`, and the `logs/` and `screenshots/` readmes; it does not contain `gpu/vk/vk_replay.cpp` or a VIctory source checkout.
+- I also inspected the supplied `victory-arc-b580-arc-b580-v2.3.zip` release archive (55 entries). It contains release documentation, logs, screenshots, and `tools/queue-stats.py`, but no source checkout, `gpu/vk/vk_replay.cpp`, or `arc-fixes-v2.1.patch`.
+- The archive's `DEVELOPERS.md` says the build was based on `trustno1-coder/VIctory-NVIDIA` at `64d4931`, then `arc-fixes-v2.1.patch` was applied before the Cargo build. Those inputs are not part of the supplied archive. The note's build recipe therefore identifies what source provenance must be recovered, not a source tree that can be edited from this ZIP.
 - The documented VIctory build is a Rust/Cargo project built from `trustno1-coder/VIctory-NVIDIA` at base commit `64d4931`, with the local `arc-fixes-v2.1.patch`. The current fork does not contain that patch or the source files. The path and replay logic cited by Longshot therefore cannot be assumed to exist in this VIctory build.
 
 Adding the environment variable to a launcher without the corresponding code would be a no-op. Copying the C++ helper into this repository would also not change the shipped executable.
